@@ -8,7 +8,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/NavOption/tradingview-scraper-go/tradingview"
+	"github.com/Nightsuki/tradingview-scraper-go/tradingview"
 )
 
 func main() {

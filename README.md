@@ -2,11 +2,11 @@
 
 Unofficial Go client for TradingView's public scanner endpoint and chart
 WebSocket. A focused port of [mnwato/tradingview-scraper](https://github.com/mnwato/tradingview-scraper),
-scoped to the subset NavOption uses for option-flow validation and IV
-cross-checks.
+scoped to historical OHLCV + indicator snapshots — the subset most useful
+for quantitative cross-checks against your own option-flow / IV pipelines.
 
 ```
-go get github.com/NavOption/tradingview-scraper-go
+go get github.com/Nightsuki/tradingview-scraper-go
 ```
 
 ## What it does
@@ -30,7 +30,7 @@ package main
 import (
     "context"
     "fmt"
-    "github.com/NavOption/tradingview-scraper-go/tradingview"
+    "github.com/Nightsuki/tradingview-scraper-go/tradingview"
 )
 
 func main() {
@@ -73,11 +73,10 @@ Cookies expire — refresh from a logged-in browser when you see 401s.
 
 ## Why this exists
 
-NavOption's option-flow signals (UOA, IV evaluation, pick suggestions)
-benefit from a cheap second opinion on price history and indicator
-agreement. TV's scanner is free, well-known, and computes the same
-indicators retail traders see — a useful sanity check before surfacing a
-recommendation.
+Option-flow and IV signals benefit from a cheap second opinion on price
+history and indicator agreement. TV's scanner is free, well-known, and
+computes the same indicators retail traders see — a useful sanity check
+before surfacing a recommendation.
 
 ## License
 

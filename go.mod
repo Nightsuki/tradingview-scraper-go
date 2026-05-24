@@ -1,4 +1,4 @@
-module github.com/NavOption/tradingview-scraper-go
+module github.com/Nightsuki/tradingview-scraper-go
 
 go 1.22
 

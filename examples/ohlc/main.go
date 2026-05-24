@@ -1,6 +1,6 @@
 // Example: pull 250 daily OHLC candles for a US stock.
 //
-//	go run github.com/NavOption/tradingview-scraper-go/examples/ohlc NASDAQ:NVDA
+//	go run github.com/Nightsuki/tradingview-scraper-go/examples/ohlc NASDAQ:NVDA
 package main
 
 import (
@@ -10,7 +10,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/NavOption/tradingview-scraper-go/tradingview"
+	"github.com/Nightsuki/tradingview-scraper-go/tradingview"
 )
 
 func main() {
